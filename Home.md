@@ -1,1 +1,1 @@
-* [Firmware](./Hypha-Home/HyphaHome-Sens/tree/main/docs/firmware)
+* [Firmware](https://github.com/Hypha-Home/HyphaHome-Sens/tree/main/docs/firmware)
