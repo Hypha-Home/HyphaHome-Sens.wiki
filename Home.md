@@ -1,1 +1,1 @@
-Welcome to the HyphaHome-Sens wiki!
+* [Firmware](./Hypha-Home/HyphaHome-Sens/tree/main/docs/firmware)
